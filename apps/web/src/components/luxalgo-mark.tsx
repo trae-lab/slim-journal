@@ -1,11 +1,10 @@
-// The LuxAlgo mark (two chevron strokes). Geometry is unchanged from the
-// official logo; renders in currentColor so it follows the theme.
+// SLIM JOURNAL monochrome mark. Theme-aware through currentColor.
 export function LuxAlgoMark({ className }: { className?: string }) {
   return (
-    <svg viewBox="0 0 41 37" role="img" fill="currentColor" className={className}>
-      <title>LuxAlgo</title>
-      <path d="M36.217 34.646l4.139-7.231L25.868 2.108 11.381 27.415h8.279l6.209-10.845z" />
-      <path d="M31.042 29.224 8.267 29.22 24.833.3h-8.277L0 29.216l4.137 7.237h31.045z" />
+    <svg viewBox="0 0 40 40" role="img" fill="none" className={className}>
+      <title>SLIM JOURNAL</title>
+      <rect x="1" y="1" width="38" height="38" rx="9" fill="currentColor" />
+      <path d="M11 12h18M11 20h18M11 28h12" stroke="var(--background)" strokeWidth="2.5" strokeLinecap="round" />
     </svg>
   );
 }
