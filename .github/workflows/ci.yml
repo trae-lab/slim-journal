@@ -2,7 +2,7 @@ name: CI
 
 on:
   push:
-    branches: [main]
+    branches: [main, vercel-free-migration]
   pull_request:
 
 jobs:
